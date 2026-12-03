@@ -6,6 +6,6 @@ target/
 .mvn/wrapper/maven-wrapper.jar
 # Secretos locales y archivos subidos por usuarios
 secretos-locales.properties
-config/
+/config/
 almacenamiento/
 *.log
