@@ -872,6 +872,35 @@
           "deuda": 1035.0
         }
       ]
+    },
+    {
+      "dni": "75241402",
+      "nombres": "HECTOR EDUARDO PALOMINO ALVITES",
+      "score": 720,
+      "nivelScore": "Puntaje alto",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVVV",
+      "deudaTotal": 900.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 1,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 900.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 945.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 990.0
+        }
+      ]
     }
   ]
 }

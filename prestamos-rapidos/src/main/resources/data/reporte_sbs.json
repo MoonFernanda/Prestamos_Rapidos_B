@@ -880,6 +880,29 @@
           "diasVencidos": 0
         }
       ]
+    },
+    {
+      "dni": "75241402",
+      "nombres": "HECTOR EDUARDO PALOMINO ALVITES",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 900.0,
+      "creditosActivos": 1,
+      "diasAtraso": 0,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 900.0,
+          "diasVencidos": 0
+        }
+      ]
     }
   ]
 }
