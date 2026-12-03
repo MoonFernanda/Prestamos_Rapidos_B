@@ -1,0 +1,209 @@
+{
+  "fuente": "PRUEBAS - datos 100% ficticios para el entorno académico",
+  "aviso": "No proviene de RENIEC. Los resultados no tienen validez.",
+  "personas": [
+    {
+      "dni": "12345678",
+      "nombres": "JUAN CARLOS",
+      "apellidoPaterno": "PEREZ",
+      "apellidoMaterno": "GOMEZ",
+      "codigoVerificacion": "9"
+    },
+    {
+      "dni": "23456789",
+      "nombres": "MARIA ELENA",
+      "apellidoPaterno": "LOPEZ",
+      "apellidoMaterno": "RUIZ",
+      "codigoVerificacion": "6"
+    },
+    {
+      "dni": "34567890",
+      "nombres": "CARLOS ALBERTO",
+      "apellidoPaterno": "RAMIREZ",
+      "apellidoMaterno": "SOTO",
+      "codigoVerificacion": "3"
+    },
+    {
+      "dni": "45678901",
+      "nombres": "ANA LUCIA",
+      "apellidoPaterno": "TORRES",
+      "apellidoMaterno": "VEGA",
+      "codigoVerificacion": "0"
+    },
+    {
+      "dni": "61234501",
+      "nombres": "ROSA ELVIRA",
+      "apellidoPaterno": "HUAMAN",
+      "apellidoMaterno": "CASTILLO",
+      "codigoVerificacion": "0"
+    },
+    {
+      "dni": "61234502",
+      "nombres": "JORGE LUIS",
+      "apellidoPaterno": "MENDOZA",
+      "apellidoMaterno": "RIOS",
+      "codigoVerificacion": "7"
+    },
+    {
+      "dni": "61234503",
+      "nombres": "LUCIA FERNANDA",
+      "apellidoPaterno": "PAREDES",
+      "apellidoMaterno": "FLORES",
+      "codigoVerificacion": "4"
+    },
+    {
+      "dni": "61234504",
+      "nombres": "PEDRO PABLO",
+      "apellidoPaterno": "SALAZAR",
+      "apellidoMaterno": "NUÑEZ",
+      "codigoVerificacion": "1"
+    },
+    {
+      "dni": "61234505",
+      "nombres": "CARMEN ROSA",
+      "apellidoPaterno": "ROJAS",
+      "apellidoMaterno": "DIAZ",
+      "codigoVerificacion": "8"
+    },
+    {
+      "dni": "61234506",
+      "nombres": "MIGUEL ANGEL",
+      "apellidoPaterno": "VARGAS",
+      "apellidoMaterno": "CRUZ",
+      "codigoVerificacion": "5"
+    },
+    {
+      "dni": "61234507",
+      "nombres": "SOFIA ISABEL",
+      "apellidoPaterno": "CASTRO",
+      "apellidoMaterno": "MEDINA",
+      "codigoVerificacion": "2"
+    },
+    {
+      "dni": "61234508",
+      "nombres": "RICARDO ANDRES",
+      "apellidoPaterno": "FLORES",
+      "apellidoMaterno": "CHAVEZ",
+      "codigoVerificacion": "9"
+    },
+    {
+      "dni": "61234509",
+      "nombres": "VALERIA NICOLE",
+      "apellidoPaterno": "GUTIERREZ",
+      "apellidoMaterno": "LEON",
+      "codigoVerificacion": "6"
+    },
+    {
+      "dni": "61234510",
+      "nombres": "FERNANDO JOSE",
+      "apellidoPaterno": "ORTIZ",
+      "apellidoMaterno": "RENGIFO",
+      "codigoVerificacion": "3"
+    },
+    {
+      "dni": "61234511",
+      "nombres": "DIANA CAROLINA",
+      "apellidoPaterno": "REYES",
+      "apellidoMaterno": "PALOMINO",
+      "codigoVerificacion": "0"
+    },
+    {
+      "dni": "70633741",
+      "nombres": "JOSE WILLIAM",
+      "apellidoPaterno": "PALOMINO",
+      "apellidoMaterno": "CAMARENA",
+      "codigoVerificacion": "1"
+    },
+    {
+      "dni": "56789012",
+      "nombres": "LUIS MIGUEL",
+      "apellidoPaterno": "QUISPE",
+      "apellidoMaterno": "HUAMAN",
+      "codigoVerificacion": "8"
+    },
+    {
+      "dni": "62000001",
+      "nombres": "ANDREA PAOLA",
+      "apellidoPaterno": "VILLANUEVA",
+      "apellidoMaterno": "SANCHEZ",
+      "codigoVerificacion": "9"
+    },
+    {
+      "dni": "62000002",
+      "nombres": "DIEGO ALONSO",
+      "apellidoPaterno": "CARRASCO",
+      "apellidoMaterno": "LEON",
+      "codigoVerificacion": "0"
+    },
+    {
+      "dni": "62000003",
+      "nombres": "KAREN LIZETH",
+      "apellidoPaterno": "MAMANI",
+      "apellidoMaterno": "QUISPE",
+      "codigoVerificacion": "1"
+    },
+    {
+      "dni": "62000004",
+      "nombres": "JOSUE DANIEL",
+      "apellidoPaterno": "ESPINOZA",
+      "apellidoMaterno": "TAPIA",
+      "codigoVerificacion": "2"
+    },
+    {
+      "dni": "62000005",
+      "nombres": "MILAGROS ANDREA",
+      "apellidoPaterno": "CHAVEZ",
+      "apellidoMaterno": "ROMERO",
+      "codigoVerificacion": "3"
+    },
+    {
+      "dni": "62000006",
+      "nombres": "BRYAN STEVEN",
+      "apellidoPaterno": "ACOSTA",
+      "apellidoMaterno": "LUNA",
+      "codigoVerificacion": "4"
+    },
+    {
+      "dni": "62000007",
+      "nombres": "YESENIA MARIBEL",
+      "apellidoPaterno": "HUAMAN",
+      "apellidoMaterno": "CONDORI",
+      "codigoVerificacion": "5"
+    },
+    {
+      "dni": "62000008",
+      "nombres": "CRISTIAN EDUARDO",
+      "apellidoPaterno": "SILVA",
+      "apellidoMaterno": "PORTILLA",
+      "codigoVerificacion": "6"
+    },
+    {
+      "dni": "62000009",
+      "nombres": "NATALY SOLEDAD",
+      "apellidoPaterno": "BENAVIDES",
+      "apellidoMaterno": "ARIAS",
+      "codigoVerificacion": "7"
+    },
+    {
+      "dni": "62000010",
+      "nombres": "OSCAR RAUL",
+      "apellidoPaterno": "TICONA",
+      "apellidoMaterno": "MAMANI",
+      "codigoVerificacion": "9"
+    },
+    {
+      "dni": "62000011",
+      "nombres": "PATRICIA ELENA",
+      "apellidoPaterno": "LOZANO",
+      "apellidoMaterno": "FARFAN",
+      "codigoVerificacion": "0"
+    },
+    {
+      "dni": "62000012",
+      "nombres": "GABRIEL ANTONIO",
+      "apellidoPaterno": "MONTES",
+      "apellidoMaterno": "ZAVALETA",
+      "codigoVerificacion": "1"
+    }
+  ]
+}

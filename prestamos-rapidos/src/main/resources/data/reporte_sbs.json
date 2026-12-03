@@ -1,0 +1,885 @@
+{
+  "fuente": "SBS - Central de Riesgos / Reporte de Deudas (SIMULADO)",
+  "aviso": "Datos ficticios para fines académicos. No hay conexión real con la SBS.",
+  "fechaProceso": "2026-08-31",
+  "clientes": [
+    {
+      "dni": "12345678",
+      "nombres": "JUAN CARLOS PEREZ GOMEZ",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 1350.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 900.0,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 450.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "23456789",
+      "nombres": "MARIA ELENA LOPEZ RUIZ",
+      "calificacion": "CPP",
+      "distribucion": {
+        "NOR": 60,
+        "CPP": 40,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 4820.5,
+      "creditosActivos": 3,
+      "diasAtraso": 15,
+      "detalle": [
+        {
+          "entidad": "FINANCIERA SOL (FICTICIA)",
+          "calificacion": "CPP",
+          "saldoDeuda": 2300.0,
+          "diasVencidos": 15
+        },
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 1720.5,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 800.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "34567890",
+      "nombres": "CARLOS ALBERTO RAMIREZ SOTO",
+      "calificacion": "DEF",
+      "distribucion": {
+        "NOR": 0,
+        "CPP": 30,
+        "DEF": 70,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 12640.0,
+      "creditosActivos": 4,
+      "diasAtraso": 75,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "DEF",
+          "saldoDeuda": 7200.0,
+          "diasVencidos": 75
+        },
+        {
+          "entidad": "FINANCIERA SOL (FICTICIA)",
+          "calificacion": "DEF",
+          "saldoDeuda": 3100.0,
+          "diasVencidos": 62
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "CPP",
+          "saldoDeuda": 1540.0,
+          "diasVencidos": 20
+        },
+        {
+          "entidad": "COOPERATIVA NORTE (FICTICIA)",
+          "calificacion": "CPP",
+          "saldoDeuda": 800.0,
+          "diasVencidos": 12
+        }
+      ]
+    },
+    {
+      "dni": "45678901",
+      "nombres": "ANA LUCIA TORRES VEGA",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 6200.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 4700.0,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "FINANCIERA SOL (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 1500.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "56789012",
+      "nombres": "LUIS MIGUEL QUISPE HUAMAN",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 0.0,
+      "creditosActivos": 0,
+      "diasAtraso": 0,
+      "detalle": []
+    },
+    {
+      "dni": "61234501",
+      "nombres": "ROSA ELVIRA HUAMÁN CASTILLO",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 800.0,
+      "creditosActivos": 1,
+      "diasAtraso": 0,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 800,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "61234502",
+      "nombres": "JORGE LUIS MENDOZA RÍOS",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 2500.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 1250.0,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "FINANCIERA SOL (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 1250.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "61234503",
+      "nombres": "LUCÍA FERNANDA PAREDES FLORES",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 1500.0,
+      "creditosActivos": 1,
+      "diasAtraso": 0,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 1500,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "61234504",
+      "nombres": "PEDRO PABLO SALAZAR NÚÑEZ",
+      "calificacion": "CPP",
+      "distribucion": {
+        "NOR": 40,
+        "CPP": 60,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 5200.0,
+      "creditosActivos": 3,
+      "diasAtraso": 20,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "CPP",
+          "saldoDeuda": 1733.33,
+          "diasVencidos": 20
+        },
+        {
+          "entidad": "FINANCIERA SOL (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 1733.33,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 1733.34,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "61234505",
+      "nombres": "CARMEN ROSA ROJAS DÍAZ",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 30000.0,
+      "creditosActivos": 4,
+      "diasAtraso": 0,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 7500.0,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "FINANCIERA SOL (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 7500.0,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 7500.0,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "BANCO DEL CENTRO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 7500.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "61234506",
+      "nombres": "MIGUEL ÁNGEL VARGAS CRUZ",
+      "calificacion": "DUD",
+      "distribucion": {
+        "NOR": 40,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 60,
+        "PER": 0
+      },
+      "deudaTotal": 18500.0,
+      "creditosActivos": 4,
+      "diasAtraso": 120,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "DUD",
+          "saldoDeuda": 4625.0,
+          "diasVencidos": 120
+        },
+        {
+          "entidad": "FINANCIERA SOL (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 4625.0,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 4625.0,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "BANCO DEL CENTRO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 4625.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "61234507",
+      "nombres": "SOFÍA ISABEL CASTRO MEDINA",
+      "calificacion": "PER",
+      "distribucion": {
+        "NOR": 40,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 60
+      },
+      "deudaTotal": 9800.0,
+      "creditosActivos": 2,
+      "diasAtraso": 365,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "PER",
+          "saldoDeuda": 4900.0,
+          "diasVencidos": 365
+        },
+        {
+          "entidad": "FINANCIERA SOL (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 4900.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "61234508",
+      "nombres": "RICARDO ANDRÉS FLORES CHÁVEZ",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 0.0,
+      "creditosActivos": 0,
+      "diasAtraso": 0,
+      "detalle": []
+    },
+    {
+      "dni": "61234509",
+      "nombres": "VALERIA NICOLE GUTIÉRREZ LEÓN",
+      "calificacion": "CPP",
+      "distribucion": {
+        "NOR": 40,
+        "CPP": 60,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 3100.0,
+      "creditosActivos": 2,
+      "diasAtraso": 5,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "CPP",
+          "saldoDeuda": 1550.0,
+          "diasVencidos": 5
+        },
+        {
+          "entidad": "FINANCIERA SOL (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 1550.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "61234510",
+      "nombres": "FERNANDO JOSÉ ORTIZ RENGIFO",
+      "calificacion": "DEF",
+      "distribucion": {
+        "NOR": 40,
+        "CPP": 0,
+        "DEF": 60,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 7600.0,
+      "creditosActivos": 3,
+      "diasAtraso": 45,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "DEF",
+          "saldoDeuda": 2533.33,
+          "diasVencidos": 45
+        },
+        {
+          "entidad": "FINANCIERA SOL (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 2533.33,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 2533.34,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "61234512",
+      "nombres": "HUGO MARTÍN CAMPOS IBARRA",
+      "calificacion": "XYZ",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 500.0,
+      "creditosActivos": 1,
+      "diasAtraso": 0,
+      "detalle": []
+    },
+    {
+      "dni": "70633741",
+      "nombres": "JOSE WILLIAM PALOMINO CAMARENA",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 1200.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 600.0,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 600.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "61234511",
+      "nombres": "DIANA CAROLINA REYES PALOMINO",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 1200.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 600.0,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 600.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "62000001",
+      "nombres": "ANDREA PAOLA VILLANUEVA SANCHEZ",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 600.0,
+      "creditosActivos": 1,
+      "diasAtraso": 0,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 600.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "62000002",
+      "nombres": "DIEGO ALONSO CARRASCO LEON",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 3500.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 1750.0,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 1750.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "62000003",
+      "nombres": "KAREN LIZETH MAMANI QUISPE",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 1800.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 900.0,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 900.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "62000004",
+      "nombres": "JOSUE DANIEL ESPINOZA TAPIA",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 2600.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 1300.0,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 1300.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "62000005",
+      "nombres": "MILAGROS ANDREA CHAVEZ ROMERO",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 4100.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 2050.0,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 2050.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "62000006",
+      "nombres": "BRYAN STEVEN ACOSTA LUNA",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 0.0,
+      "creditosActivos": 0,
+      "diasAtraso": 0,
+      "detalle": []
+    },
+    {
+      "dni": "62000007",
+      "nombres": "YESENIA MARIBEL HUAMAN CONDORI",
+      "calificacion": "CPP",
+      "distribucion": {
+        "NOR": 50,
+        "CPP": 50,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 3900.0,
+      "creditosActivos": 3,
+      "diasAtraso": 20,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "CPP",
+          "saldoDeuda": 1300.0,
+          "diasVencidos": 20
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 1300.0,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "FINANCIERA SOL (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 1300.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "62000008",
+      "nombres": "CRISTIAN EDUARDO SILVA PORTILLA",
+      "calificacion": "CPP",
+      "distribucion": {
+        "NOR": 50,
+        "CPP": 50,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 6200.0,
+      "creditosActivos": 3,
+      "diasAtraso": 20,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "CPP",
+          "saldoDeuda": 2066.67,
+          "diasVencidos": 20
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 2066.67,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "FINANCIERA SOL (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 2066.66,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "62000009",
+      "nombres": "NATALY SOLEDAD BENAVIDES ARIAS",
+      "calificacion": "DEF",
+      "distribucion": {
+        "NOR": 40,
+        "CPP": 0,
+        "DEF": 60,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 8900.0,
+      "creditosActivos": 3,
+      "diasAtraso": 45,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "DEF",
+          "saldoDeuda": 2966.67,
+          "diasVencidos": 45
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 2966.67,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "FINANCIERA SOL (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 2966.66,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "62000010",
+      "nombres": "OSCAR RAUL TICONA MAMANI",
+      "calificacion": "DUD",
+      "distribucion": {
+        "NOR": 40,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 60,
+        "PER": 0
+      },
+      "deudaTotal": 14300.0,
+      "creditosActivos": 4,
+      "diasAtraso": 120,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "DUD",
+          "saldoDeuda": 3575.0,
+          "diasVencidos": 120
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 3575.0,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "FINANCIERA SOL (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 3575.0,
+          "diasVencidos": 0
+        },
+        {
+          "entidad": "COOPERATIVA CUMBRE (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 3575.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "62000011",
+      "nombres": "PATRICIA ELENA LOZANO FARFAN",
+      "calificacion": "PER",
+      "distribucion": {
+        "NOR": 40,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 60
+      },
+      "deudaTotal": 11200.0,
+      "creditosActivos": 2,
+      "diasAtraso": 365,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "PER",
+          "saldoDeuda": 5600.0,
+          "diasVencidos": 365
+        },
+        {
+          "entidad": "CAJA PACIFICO (FICTICIA)",
+          "calificacion": "NOR",
+          "saldoDeuda": 5600.0,
+          "diasVencidos": 0
+        }
+      ]
+    },
+    {
+      "dni": "62000012",
+      "nombres": "GABRIEL ANTONIO MONTES ZAVALETA",
+      "calificacion": "NOR",
+      "distribucion": {
+        "NOR": 100,
+        "CPP": 0,
+        "DEF": 0,
+        "DUD": 0,
+        "PER": 0
+      },
+      "deudaTotal": 900.0,
+      "creditosActivos": 1,
+      "diasAtraso": 0,
+      "detalle": [
+        {
+          "entidad": "BANCO ANDINO (FICTICIO)",
+          "calificacion": "NOR",
+          "saldoDeuda": 900.0,
+          "diasVencidos": 0
+        }
+      ]
+    }
+  ]
+}

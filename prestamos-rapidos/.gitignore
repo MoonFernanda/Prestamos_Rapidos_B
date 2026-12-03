@@ -1,0 +1,11 @@
+# Compilados y entorno
+target/
+.idea/
+*.iml
+.vscode/
+.mvn/wrapper/maven-wrapper.jar
+# Secretos locales y archivos subidos por usuarios
+secretos-locales.properties
+config/
+almacenamiento/
+*.log

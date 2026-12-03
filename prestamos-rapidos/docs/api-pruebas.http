@@ -1,0 +1,83 @@
+### Pruebas rápidas de la API (extensión "REST Client" de VS Code)
+@base = http://localhost:8080
+
+### Salud
+GET {{base}}/api/health
+
+### Login analista (copiar el "token" de la respuesta)
+# @name loginAnalista
+POST {{base}}/api/auth/login
+Content-Type: application/json
+
+{ "usuario": "analista@demo.com", "password": "Demo2026!" }
+
+###
+@tokenAnalista = {{loginAnalista.response.body.token}}
+
+### Buscar cliente por DNI (datos + SBS + Buró + solicitudes)
+GET {{base}}/api/clientes/dni/12345678/consulta
+Authorization: Bearer {{tokenAnalista}}
+
+### Evaluar riesgo de la solicitud 1 verificando el DNI
+POST {{base}}/api/evaluaciones/1?dni=12345678
+Authorization: Bearer {{tokenAnalista}}
+
+### Ver los documentos adjuntos de la solicitud 1
+GET {{base}}/api/solicitudes/1/documentos
+Authorization: Bearer {{tokenAnalista}}
+
+### Validar un documento (usar el "id" de la lista anterior)
+PUT {{base}}/api/documentos/1/verificacion
+Authorization: Bearer {{tokenAnalista}}
+Content-Type: application/json
+
+{ "estado": "VALIDADO", "datos": { "periodo": "2026-09", "montoDocumento": 3500, "empleador": "Empresa Demo S.A.C." } }
+
+### Validar el segundo documento (recibo)
+PUT {{base}}/api/documentos/2/verificacion
+Authorization: Bearer {{tokenAnalista}}
+Content-Type: application/json
+
+{ "estado": "VALIDADO", "observacion": "Recibo vigente, dirección revisada" }
+
+### Recomendar (requiere ambos documentos VALIDADOS)
+POST {{base}}/api/solicitudes/1/analisis
+Authorization: Bearer {{tokenAnalista}}
+Content-Type: application/json
+
+{ "recomendacion": "RECOMENDAR", "observaciones": "Buen comportamiento de pago y capacidad suficiente." }
+
+### Login aprobador
+# @name loginAprobador
+POST {{base}}/api/auth/login
+Content-Type: application/json
+
+{ "usuario": "aprobador@demo.com", "password": "Demo2026!" }
+
+###
+@tokenAprobador = {{loginAprobador.response.body.token}}
+
+### Aprobar
+POST {{base}}/api/solicitudes/1/decision
+Authorization: Bearer {{tokenAprobador}}
+Content-Type: application/json
+
+{ "decision": "APROBADA", "justificacion": "Historial favorable y ratio dentro del límite institucional." }
+
+### Login admin
+# @name loginAdmin
+POST {{base}}/api/auth/login
+Content-Type: application/json
+
+{ "usuario": "admin@demo.com", "password": "Demo2026!" }
+
+###
+@tokenAdmin = {{loginAdmin.response.body.token}}
+
+### Desembolsar (crea préstamo y cronograma)
+POST {{base}}/api/solicitudes/1/desembolso
+Authorization: Bearer {{tokenAdmin}}
+
+### Prueba de seguridad: el analista NO puede ver el panel del admin (403)
+GET {{base}}/api/admin/resumen
+Authorization: Bearer {{tokenAnalista}}

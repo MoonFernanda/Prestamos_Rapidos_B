@@ -1,0 +1,877 @@
+{
+  "fuente": "Buró de crédito (SIMULADO)",
+  "aviso": "Datos ficticios para fines académicos. No hay conexión real con Equifax/Infocorp ni Sentinel.",
+  "fechaProceso": "2026-08-31",
+  "clientes": [
+    {
+      "dni": "12345678",
+      "nombres": "JUAN CARLOS PEREZ GOMEZ",
+      "score": 820,
+      "nivelScore": "Buen puntaje",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVVV",
+      "deudaTotal": 1350.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 1350.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 1520.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 1690.0
+        }
+      ]
+    },
+    {
+      "dni": "23456789",
+      "nombres": "MARIA ELENA LOPEZ RUIZ",
+      "score": 560,
+      "nivelScore": "Puntaje regular",
+      "semaforoActual": "A",
+      "semaforos12m": "VVVVVVVVAAVA",
+      "deudaTotal": 4820.5,
+      "deudaImpaga": 350.0,
+      "creditosActivos": 3,
+      "diasAtraso": 15,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "A",
+          "deuda": 4820.5
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 4950.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "A",
+          "deuda": 5100.0
+        }
+      ]
+    },
+    {
+      "dni": "34567890",
+      "nombres": "CARLOS ALBERTO RAMIREZ SOTO",
+      "score": 280,
+      "nivelScore": "Puntaje muy bajo",
+      "semaforoActual": "R",
+      "semaforos12m": "AAARRRRRRRRR",
+      "deudaTotal": 12640.0,
+      "deudaImpaga": 4100.0,
+      "creditosActivos": 4,
+      "diasAtraso": 75,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "R",
+          "deuda": 12640.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "R",
+          "deuda": 12310.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "R",
+          "deuda": 11980.0
+        }
+      ]
+    },
+    {
+      "dni": "45678901",
+      "nombres": "ANA LUCIA TORRES VEGA",
+      "score": 750,
+      "nivelScore": "Buen puntaje",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVVV",
+      "deudaTotal": 6200.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 6200.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 6480.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 6750.0
+        }
+      ]
+    },
+    {
+      "dni": "61234501",
+      "nombres": "ROSA ELVIRA HUAMÁN CASTILLO",
+      "score": 780,
+      "nivelScore": "Puntaje alto",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVVV",
+      "deudaTotal": 800.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 1,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 800.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 824.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 848.0
+        }
+      ]
+    },
+    {
+      "dni": "61234502",
+      "nombres": "JORGE LUIS MENDOZA RÍOS",
+      "score": 710,
+      "nivelScore": "Puntaje alto",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVVV",
+      "deudaTotal": 2500.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 2500.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 2575.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 2650.0
+        }
+      ]
+    },
+    {
+      "dni": "61234503",
+      "nombres": "LUCÍA FERNANDA PAREDES FLORES",
+      "score": 650,
+      "nivelScore": "Puntaje regular",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVVV",
+      "deudaTotal": 1500.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 1,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 1500.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 1545.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 1590.0
+        }
+      ]
+    },
+    {
+      "dni": "61234504",
+      "nombres": "PEDRO PABLO SALAZAR NÚÑEZ",
+      "score": 520,
+      "nivelScore": "Puntaje regular",
+      "semaforoActual": "A",
+      "semaforos12m": "VVVVVVVVVVVA",
+      "deudaTotal": 5200.0,
+      "deudaImpaga": 520.0,
+      "creditosActivos": 3,
+      "diasAtraso": 20,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "A",
+          "deuda": 5200.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "A",
+          "deuda": 5356.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "A",
+          "deuda": 5512.0
+        }
+      ]
+    },
+    {
+      "dni": "61234505",
+      "nombres": "CARMEN ROSA ROJAS DÍAZ",
+      "score": 720,
+      "nivelScore": "Puntaje alto",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVVV",
+      "deudaTotal": 30000.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 4,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 30000.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 30900.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 31800.0
+        }
+      ]
+    },
+    {
+      "dni": "61234506",
+      "nombres": "MIGUEL ÁNGEL VARGAS CRUZ",
+      "score": 190,
+      "nivelScore": "Puntaje bajo",
+      "semaforoActual": "R",
+      "semaforos12m": "VVVVVVVVVVVR",
+      "deudaTotal": 18500.0,
+      "deudaImpaga": 1850.0,
+      "creditosActivos": 4,
+      "diasAtraso": 120,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "R",
+          "deuda": 18500.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "R",
+          "deuda": 19055.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "R",
+          "deuda": 19610.0
+        }
+      ]
+    },
+    {
+      "dni": "61234507",
+      "nombres": "SOFÍA ISABEL CASTRO MEDINA",
+      "score": 120,
+      "nivelScore": "Puntaje bajo",
+      "semaforoActual": "R",
+      "semaforos12m": "VVVVVVVVVVVR",
+      "deudaTotal": 9800.0,
+      "deudaImpaga": 980.0,
+      "creditosActivos": 2,
+      "diasAtraso": 365,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "R",
+          "deuda": 9800.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "R",
+          "deuda": 10094.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "R",
+          "deuda": 10388.0
+        }
+      ]
+    },
+    {
+      "dni": "61234508",
+      "nombres": "RICARDO ANDRÉS FLORES CHÁVEZ",
+      "score": 500,
+      "nivelScore": "Puntaje regular",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVVV",
+      "deudaTotal": 0.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 0,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 0.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 0.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 0.0
+        }
+      ]
+    },
+    {
+      "dni": "61234509",
+      "nombres": "VALERIA NICOLE GUTIÉRREZ LEÓN",
+      "score": 690,
+      "nivelScore": "Puntaje regular",
+      "semaforoActual": "A",
+      "semaforos12m": "VVVVVVVVVVVA",
+      "deudaTotal": 3100.0,
+      "deudaImpaga": 310.0,
+      "creditosActivos": 2,
+      "diasAtraso": 5,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "A",
+          "deuda": 3100.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "A",
+          "deuda": 3193.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "A",
+          "deuda": 3286.0
+        }
+      ]
+    },
+    {
+      "dni": "61234510",
+      "nombres": "FERNANDO JOSÉ ORTIZ RENGIFO",
+      "score": 380,
+      "nivelScore": "Puntaje bajo",
+      "semaforoActual": "R",
+      "semaforos12m": "VVVVVVVVVVVR",
+      "deudaTotal": 7600.0,
+      "deudaImpaga": 760.0,
+      "creditosActivos": 3,
+      "diasAtraso": 45,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "R",
+          "deuda": 7600.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "R",
+          "deuda": 7828.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "R",
+          "deuda": 8056.0
+        }
+      ]
+    },
+    {
+      "dni": "61234511",
+      "nombres": "DIANA CAROLINA REYES PALOMINO",
+      "score": 740,
+      "nivelScore": "Puntaje alto",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVVV",
+      "deudaTotal": 1200.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 1,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 1200.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 1236.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 1272.0
+        }
+      ]
+    },
+    {
+      "dni": "61234512",
+      "nombres": "HUGO MARTÍN CAMPOS IBARRA",
+      "score": 700,
+      "nivelScore": "Puntaje alto",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVVV",
+      "deudaTotal": 500.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 1,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 500.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 515.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 530.0
+        }
+      ]
+    },
+    {
+      "dni": "70633741",
+      "nombres": "JOSE WILLIAM PALOMINO CAMARENA",
+      "score": 740,
+      "nivelScore": "Puntaje alto",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVVV",
+      "deudaTotal": 1200.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 1200.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 1296.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 1380.0
+        }
+      ]
+    },
+    {
+      "dni": "56789012",
+      "nombres": "LUIS MIGUEL QUISPE HUAMAN",
+      "score": 740,
+      "nivelScore": "Puntaje alto",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVVV",
+      "deudaTotal": 2100.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 2100.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 2268.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 2415.0
+        }
+      ]
+    },
+    {
+      "dni": "62000001",
+      "nombres": "ANDREA PAOLA VILLANUEVA SANCHEZ",
+      "score": 850,
+      "nivelScore": "Puntaje alto",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVVV",
+      "deudaTotal": 600.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 1,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 600.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 648.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 690.0
+        }
+      ]
+    },
+    {
+      "dni": "62000002",
+      "nombres": "DIEGO ALONSO CARRASCO LEON",
+      "score": 740,
+      "nivelScore": "Puntaje alto",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVVV",
+      "deudaTotal": 3500.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 3500.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 3780.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 4025.0
+        }
+      ]
+    },
+    {
+      "dni": "62000003",
+      "nombres": "KAREN LIZETH MAMANI QUISPE",
+      "score": 740,
+      "nivelScore": "Puntaje alto",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVVV",
+      "deudaTotal": 1800.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 1800.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 1944.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 2070.0
+        }
+      ]
+    },
+    {
+      "dni": "62000004",
+      "nombres": "JOSUE DANIEL ESPINOZA TAPIA",
+      "score": 620,
+      "nivelScore": "Puntaje regular",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVAV",
+      "deudaTotal": 2600.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 2600.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "A",
+          "deuda": 2808.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 2990.0
+        }
+      ]
+    },
+    {
+      "dni": "62000005",
+      "nombres": "MILAGROS ANDREA CHAVEZ ROMERO",
+      "score": 620,
+      "nivelScore": "Puntaje regular",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVAV",
+      "deudaTotal": 4100.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 2,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 4100.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "A",
+          "deuda": 4428.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 4715.0
+        }
+      ]
+    },
+    {
+      "dni": "62000006",
+      "nombres": "BRYAN STEVEN ACOSTA LUNA",
+      "score": 500,
+      "nivelScore": "Puntaje regular",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVVV",
+      "deudaTotal": 0.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 0,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 0.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 0.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 0.0
+        }
+      ]
+    },
+    {
+      "dni": "62000007",
+      "nombres": "YESENIA MARIBEL HUAMAN CONDORI",
+      "score": 540,
+      "nivelScore": "Puntaje regular",
+      "semaforoActual": "A",
+      "semaforos12m": "VVVVVVVVVVVA",
+      "deudaTotal": 3900.0,
+      "deudaImpaga": 390.0,
+      "creditosActivos": 3,
+      "diasAtraso": 20,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "A",
+          "deuda": 3900.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 4212.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 4485.0
+        }
+      ]
+    },
+    {
+      "dni": "62000008",
+      "nombres": "CRISTIAN EDUARDO SILVA PORTILLA",
+      "score": 540,
+      "nivelScore": "Puntaje regular",
+      "semaforoActual": "A",
+      "semaforos12m": "VVVVVVVVVVVA",
+      "deudaTotal": 6200.0,
+      "deudaImpaga": 620.0,
+      "creditosActivos": 3,
+      "diasAtraso": 20,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "A",
+          "deuda": 6200.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 6696.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 7130.0
+        }
+      ]
+    },
+    {
+      "dni": "62000009",
+      "nombres": "NATALY SOLEDAD BENAVIDES ARIAS",
+      "score": 380,
+      "nivelScore": "Puntaje bajo",
+      "semaforoActual": "R",
+      "semaforos12m": "VVVVVVVVVARR",
+      "deudaTotal": 8900.0,
+      "deudaImpaga": 890.0,
+      "creditosActivos": 3,
+      "diasAtraso": 45,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "R",
+          "deuda": 8900.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "R",
+          "deuda": 9612.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "A",
+          "deuda": 10235.0
+        }
+      ]
+    },
+    {
+      "dni": "62000010",
+      "nombres": "OSCAR RAUL TICONA MAMANI",
+      "score": 190,
+      "nivelScore": "Puntaje bajo",
+      "semaforoActual": "R",
+      "semaforos12m": "VVVVVVVVARRR",
+      "deudaTotal": 14300.0,
+      "deudaImpaga": 1430.0,
+      "creditosActivos": 4,
+      "diasAtraso": 120,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "R",
+          "deuda": 14300.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "R",
+          "deuda": 15444.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "R",
+          "deuda": 16445.0
+        }
+      ]
+    },
+    {
+      "dni": "62000011",
+      "nombres": "PATRICIA ELENA LOZANO FARFAN",
+      "score": 120,
+      "nivelScore": "Puntaje muy bajo",
+      "semaforoActual": "R",
+      "semaforos12m": "AARRRRRRRRRR",
+      "deudaTotal": 11200.0,
+      "deudaImpaga": 1120.0,
+      "creditosActivos": 2,
+      "diasAtraso": 365,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "R",
+          "deuda": 11200.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "R",
+          "deuda": 12096.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "R",
+          "deuda": 12880.0
+        }
+      ]
+    },
+    {
+      "dni": "62000012",
+      "nombres": "GABRIEL ANTONIO MONTES ZAVALETA",
+      "score": 850,
+      "nivelScore": "Puntaje alto",
+      "semaforoActual": "V",
+      "semaforos12m": "VVVVVVVVVVVV",
+      "deudaTotal": 900.0,
+      "deudaImpaga": 0.0,
+      "creditosActivos": 1,
+      "diasAtraso": 0,
+      "historialPagos": [
+        {
+          "periodo": "2026-08",
+          "semaforo": "V",
+          "deuda": 900.0
+        },
+        {
+          "periodo": "2026-07",
+          "semaforo": "V",
+          "deuda": 972.0
+        },
+        {
+          "periodo": "2026-06",
+          "semaforo": "V",
+          "deuda": 1035.0
+        }
+      ]
+    }
+  ]
+}
